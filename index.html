@@ -20,6 +20,11 @@ color: #000;
 font-family: Arial, sans-serif;
 position: relative;
 z-index: 1001;
+width: 100%;
+max-width: 3009px;
+margin-left: auto;
+margin-right: auto;
+box-sizing: border-box;
 }
 
 .nav-links {
@@ -194,8 +199,6 @@ z-index: 2;
 
 .image-container-1 {
 margin-top: 10px;
-margin-left: 0px;
-margin-right: 0px;
 margin-bottom: 0px;
 height: 4400px;
 width: 3009px;
@@ -204,6 +207,8 @@ display: grid;
 position: relative;
 z-index: 1;
 overflow: visible;
+margin-left: auto;
+margin-right: auto;
 }
 
 .image-1 {
@@ -381,6 +386,10 @@ padding-bottom: 10px;
     justify-content: flex-start;
     align-items: center;
     padding: 12px 15px;
+    max-width: none;
+    width: 100%;
+    margin-left: 0;
+    margin-right: 0;
   }
 
   .nav-links {
@@ -423,10 +432,10 @@ padding-bottom: 10px;
   }
 
   .image-container-1 {
-    width: calc(100% - 24px);
+    width: 100%;
     height: auto;
-    margin-left: 12px;
-    margin-right: 12px;
+    margin-left: 0;
+    margin-right: 0;
     max-width: 100%;
   }
 
@@ -434,6 +443,7 @@ padding-bottom: 10px;
     width: 100%;
     height: auto;
     object-fit: contain;
+    box-sizing: border-box;
   }
 
   .sticky-note {
@@ -513,9 +523,9 @@ padding-bottom: 10px;
   }
 
   .image-container-1 {
-    width: calc(100% - 16px);
-    margin-left: 8px;
-    margin-right: 8px;
+    width: 100%;
+    margin-left: 0;
+    margin-right: 0;
   }
 }
 </style>
