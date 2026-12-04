@@ -178,7 +178,7 @@ display: inline-block;
 }
 
 .image-container-2 {
-margin-top: 290px; /* ~87% reduction from 2240px — brings footer much closer to sticky note on desktop */
+margin-top: 290px;
 margin-left: 0px;
 margin-right: 0px;
 margin-bottom: 40px;
@@ -225,7 +225,11 @@ box-sizing: border-box;
 
 body {
 position: relative;
-padding-bottom: 10px;
+min-height: 100vh;
+display: flex;
+flex-direction: column;
+padding-bottom: 0;
+margin: 0;
 }
 
 /* ==================== STICKY NOTE STYLES ==================== */
@@ -369,8 +373,9 @@ background-color: #000;
 
 footer {
 position: static;
-bottom: 0;
 width: 100%;
+margin-top: auto; /* pushes footer to the true bottom */
+padding-bottom: 10px; /* exactly 10px bottom margin */
 }
 
 .copyright_text {
@@ -379,7 +384,7 @@ font-family: Arial, sans-serif;
 cursor: pointer;
 align-items: center;
 text-align: center;
-padding-bottom: 10px;
+padding-bottom: 0;
 }
 
 /* ==================== MEDIA QUERIES ==================== */
