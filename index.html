@@ -232,7 +232,7 @@ padding-bottom: 0px;
 .sticky-note {
 position: relative;
 top: auto;
-margin-top: 0px;
+margin-top: -1400px; /* pulls sticky note up to cut the desktop gap roughly in half */
 margin-bottom: 20px;
 left: 50%;
 transform: translateX(-211%);
@@ -457,7 +457,7 @@ padding-bottom: 10px;
     width: 92vw !important;
     max-width: 360px !important;
     height: 180px !important;
-    margin: 200px 0 40px 0 !important;
+    margin: 200px 0 40px 0 !important; /* mobile spacing kept as-is */
   }
 
   .sticky-note.enlarged {
